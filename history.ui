@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>852</width>
+    <height>558</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: qlineargradient(spread:pad, x1:1, y1:1, x2:0, y2:0, stop:0 rgba(81, 0, 135, 255), stop:0.427447 rgba(41, 61, 132, 235), stop:1 rgba(155, 79, 165, 255));
+font-family: &quot;Noto Sans SC&quot;;</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="1" column="0">
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <item>
+      <widget class="QPushButton" name="mainBtn">
+       <property name="styleSheet">
+        <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>Главная</string>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>icons/home_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/home_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="rulesBtn">
+       <property name="styleSheet">
+        <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>Правила игры</string>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>icons/help_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/help_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="statisticsBtn">
+       <property name="styleSheet">
+        <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>Статистика</string>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>icons/bar_chart_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/bar_chart_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="historyBtn">
+       <property name="styleSheet">
+        <string notr="true">background-color: rgba(0, 0, 0, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>История игр</string>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>icons/history_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/history_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="settingsBtn">
+       <property name="styleSheet">
+        <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>Настройки</string>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>icons/settings_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/settings_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item row="0" column="0">
+    <widget class="QTableWidget" name="tableWidget">
+     <property name="autoFillBackground">
+      <bool>true</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font-size: 15pt;
+font-weight: bold;</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

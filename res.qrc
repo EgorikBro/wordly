@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="icon">
+    <file>icons/bar_chart_FILL0_wght400_GRAD0_opsz24.png</file>
+    <file>icons/help_FILL0_wght400_GRAD0_opsz24.png</file>
+    <file>icons/history_FILL0_wght400_GRAD0_opsz24.png</file>
+    <file>icons/home_FILL0_wght400_GRAD0_opsz24.png</file>
+    <file>icons/settings_FILL0_wght400_GRAD0_opsz24.png</file>
+  </qresource>
+</RCC>

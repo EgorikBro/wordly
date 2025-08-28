@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>825</width>
+    <height>555</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: qlineargradient(spread:pad, x1:1, y1:1, x2:0, y2:0, stop:0 rgba(81, 0, 135, 255), stop:0.427447 rgba(41, 61, 132, 235), stop:1 rgba(155, 79, 165, 255));
+font-family: &quot;Noto Sans SC&quot;;</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="5" column="0">
+     <widget class="QPushButton" name="fiveLettersBtn">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>5 букв</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="0">
+     <widget class="QLabel" name="label">
+      <property name="toolTip">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border: 1px</string>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:24pt; font-weight:600; color:#8f8f8f;&quot;&gt;В&lt;/span&gt;&lt;span style=&quot; font-size:24pt; font-weight:600; color:#00aa00;&quot;&gt;о&lt;/span&gt;&lt;span style=&quot; font-size:24pt; font-weight:600; color:#cfcf00;&quot;&gt;р&lt;/span&gt;&lt;span style=&quot; font-size:24pt; font-weight:600; color:#8f8f8f;&quot;&gt;д&lt;/span&gt;&lt;span style=&quot; font-size:24pt; font-weight:600; color:#00aa00;&quot;&gt;л&lt;/span&gt;&lt;span style=&quot; font-size:24pt; font-weight:600; color:#cfcf00;&quot;&gt;и&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+     </widget>
+    </item>
+    <item row="7" column="0">
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QPushButton" name="mainBtn">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgba(0, 0, 0, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>Главная</string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>icons/home_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/home_FILL0_wght400_GRAD0_opsz24.png</iconset>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="rulesBtn">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>Правила игры</string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>icons/help_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/help_FILL0_wght400_GRAD0_opsz24.png</iconset>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="statisticsBtn">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>Статистика</string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>icons/bar_chart_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/bar_chart_FILL0_wght400_GRAD0_opsz24.png</iconset>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="historyBtn">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>История игр</string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>icons/history_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/history_FILL0_wght400_GRAD0_opsz24.png</iconset>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="settingsBtn">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+font-size: 13pt;
+border-radius: 7px;
+color: white;
+font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>Настройки</string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>icons/settings_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/settings_FILL0_wght400_GRAD0_opsz24.png</iconset>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item row="2" column="0">
+     <widget class="QPushButton" name="friendBtn">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+border-radius: 7px;
+font-size: 13pt;
+color: white;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Загадать слово другу</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="0">
+     <widget class="QPushButton" name="fourLettersBtn">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+border-radius: 7px;
+font-size: 13pt;
+color: white;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>4 буквы</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0">
+     <widget class="QPushButton" name="timeBtn">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+border-radius: 7px;
+font-size: 13pt;
+color: white;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Угадывание на время</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QPushButton" name="passingBtn">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+border-radius: 7px;
+font-size: 13pt;
+color: white;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Прохождение</string>
+      </property>
+     </widget>
+    </item>
+    <item row="6" column="0">
+     <widget class="QPushButton" name="sixLettersBtn">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgba(255, 255, 255, 30);
+border: 1px solid rgba(255, 255, 255, 40);
+border-radius: 7px;
+font-size: 13pt;
+color: white;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>6 букв</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources>
+  <include location="res.qrc"/>
+ </resources>
+ <connections/>
+</ui>
